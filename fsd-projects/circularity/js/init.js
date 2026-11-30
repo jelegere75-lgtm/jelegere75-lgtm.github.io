@@ -69,8 +69,7 @@ var init = function (window) {
       }
     }
 
-            
-        }
+                
     
         /* 
         This Function should check the position of a circle that is passed to the 
